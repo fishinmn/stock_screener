@@ -14,5 +14,13 @@
         "revenueActual": NaN,
         "revenueEstimated": 889021900,
         "symbol": "DOCU"
+    },
+    {
+        "date": "2026-12-09",
+        "epsActual": NaN,
+        "epsEstimated": 6.33,
+        "revenueActual": NaN,
+        "revenueEstimated": 6829085000,
+        "symbol": "ADBE"
     }
 ]
