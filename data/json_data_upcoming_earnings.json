@@ -1,13 +1,5 @@
 [
     {
-        "date": "2026-12-03",
-        "epsActual": NaN,
-        "epsEstimated": 1.18,
-        "revenueActual": NaN,
-        "revenueEstimated": 889020700,
-        "symbol": "DOCU"
-    },
-    {
         "date": "2026-12-09",
         "epsActual": NaN,
         "epsEstimated": 6.33,
@@ -20,7 +12,7 @@
         "epsActual": NaN,
         "epsEstimated": 4.93,
         "revenueActual": NaN,
-        "revenueEstimated": 74449670000,
+        "revenueEstimated": 74581640000,
         "symbol": "COST"
     }
 ]
