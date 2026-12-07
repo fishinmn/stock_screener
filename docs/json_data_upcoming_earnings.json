@@ -14,5 +14,13 @@
         "revenueActual": NaN,
         "revenueEstimated": 74734260000,
         "symbol": "COST"
+    },
+    {
+        "date": "2026-12-17",
+        "epsActual": NaN,
+        "epsEstimated": 0.3821,
+        "revenueActual": NaN,
+        "revenueEstimated": 11145070000,
+        "symbol": "NKE"
     }
 ]
