@@ -10,9 +10,9 @@
     {
         "date": "2026-12-10",
         "epsActual": NaN,
-        "epsEstimated": 4.89,
+        "epsEstimated": 4.95,
         "revenueActual": NaN,
-        "revenueEstimated": 74734260000,
+        "revenueEstimated": 74897050000,
         "symbol": "COST"
     },
     {
@@ -26,7 +26,7 @@
     {
         "date": "2026-12-18",
         "epsActual": NaN,
-        "epsEstimated": 0.2227,
+        "epsEstimated": 0.2218,
         "revenueActual": NaN,
         "revenueEstimated": 6471710000,
         "symbol": "CCL"
