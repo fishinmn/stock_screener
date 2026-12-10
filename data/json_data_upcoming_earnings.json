@@ -1,13 +1,5 @@
 [
     {
-        "date": "2026-12-09",
-        "epsActual": NaN,
-        "epsEstimated": 6.33,
-        "revenueActual": NaN,
-        "revenueEstimated": 6829074000,
-        "symbol": "ADBE"
-    },
-    {
         "date": "2026-12-10",
         "epsActual": NaN,
         "epsEstimated": 4.95,
@@ -18,17 +10,17 @@
     {
         "date": "2026-12-17",
         "epsActual": NaN,
-        "epsEstimated": 0.3836,
+        "epsEstimated": 0.3854,
         "revenueActual": NaN,
-        "revenueEstimated": 11145060000,
+        "revenueEstimated": 11150650000,
         "symbol": "NKE"
     },
     {
         "date": "2026-12-18",
         "epsActual": NaN,
-        "epsEstimated": 0.2218,
+        "epsEstimated": 0.2214,
         "revenueActual": NaN,
-        "revenueEstimated": 6471710000,
+        "revenueEstimated": 6471441000,
         "symbol": "CCL"
     }
 ]
