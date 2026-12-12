@@ -1,5 +1,5 @@
 date,symbol,epsActual,epsEstimated,revenueActual,revenueEstimated,Symbol,longName,sector,industry,industryKey,marketCap,priceToSalesTrailing12Months,currentRatio,quickRatio,revenueGrowth,grossMargins,trailingPE,forwardPE,PS_adj,pegRatio,dividendYield,earningsGrowth,profitMargins,shortPercentOfFloat,pegRatio,score
-2026-12-10,COST,4.93,4.95,75767000000,74897050000,COST,Costco Wholesale Corporation,Consumer Defensive,Discount Stores,discount-stores,472517672960,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
-2026-12-09,ADBE,6.38,6.33,6866000000,6829074000,ADBE,Adobe Inc.,Technology,Software - Application,software-application,79402639360,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
-2026-12-03,DOCU,1.25,1.18,896906000,889020700,DOCU,"DocuSign, Inc.",Technology,Software - Application,software-application,15427609600,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
-2026-12-01,NIO,-0.01,-0.03,5056859000,4938586000,NIO,NIO Inc.,Consumer Cyclical,Auto Manufacturers,auto-manufacturers,6214054400,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+2026-12-10,COST,4.93,4.95,75767000000,74897050000,COST,Costco Wholesale Corporation,Consumer Defensive,Discount Stores,discount-stores,465505517568,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+2026-12-09,ADBE,6.38,6.33,6866000000,6829074000,ADBE,Adobe Inc.,Technology,Software - Application,software-application,80910786560,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+2026-12-03,DOCU,1.25,1.18,896906000,889020700,DOCU,"DocuSign, Inc.",Technology,Software - Application,software-application,15181198336,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+2026-12-01,NIO,-0.01,-0.03,5056859000,4938586000,NIO,NIO Inc.,Consumer Cyclical,Auto Manufacturers,auto-manufacturers,6589904896,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
