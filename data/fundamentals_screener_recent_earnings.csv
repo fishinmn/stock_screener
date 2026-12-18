@@ -1,5 +1,5 @@
 date,symbol,epsActual,epsEstimated,revenueActual,revenueEstimated,Symbol,longName,sector,industry,industryKey,marketCap,priceToSalesTrailing12Months,currentRatio,quickRatio,revenueGrowth,grossMargins,trailingPE,forwardPE,PS_adj,pegRatio,dividendYield,earningsGrowth,profitMargins,shortPercentOfFloat,pegRatio,score
-2026-12-18,CCL,,0.2221,,6470777000,CCL,Carnival Corporation Ltd.,Consumer Cyclical,Travel Services,travel-services,39450861568,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
-2026-12-17,NKE,0.37,0.3859,11023000000.0,11109180000,NKE,"NIKE, Inc.",Consumer Cyclical,Footwear & Accessories,footwear-accessories,50515349504,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
-2026-12-10,COST,4.93,4.95,75767000000.0,74897050000,COST,Costco Wholesale Corporation,Consumer Defensive,Discount Stores,discount-stores,452543873024,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
-2026-12-09,ADBE,6.38,6.33,6866000000.0,6829074000,ADBE,Adobe Inc.,Technology,Software - Application,software-application,78793539584,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+2026-12-18,CCL,0.24,0.2221,6463000000,6470777000,CCL,Carnival Corporation Ltd.,Consumer Cyclical,Travel Services,travel-services,42124214272,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+2026-12-17,NKE,0.37,0.3859,11023000000,11109180000,NKE,"NIKE, Inc.",Consumer Cyclical,Footwear & Accessories,footwear-accessories,48510185472,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+2026-12-10,COST,4.93,4.95,75767000000,74897050000,COST,Costco Wholesale Corporation,Consumer Defensive,Discount Stores,discount-stores,461610680320,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+2026-12-09,ADBE,6.38,6.33,6866000000,6829074000,ADBE,Adobe Inc.,Technology,Software - Application,software-application,79151603712,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
