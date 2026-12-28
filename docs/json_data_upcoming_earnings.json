@@ -1,1 +1,10 @@
-[]
+[
+    {
+        "date": "2027-01-07",
+        "epsActual": NaN,
+        "epsEstimated": -0.158,
+        "revenueActual": NaN,
+        "revenueEstimated": 264370900,
+        "symbol": "TLRY"
+    }
+]
